@@ -1,0 +1,157 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* LIGHT MODE */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(135deg, #DBEAFE, #C4B5FD, #E0E7FF);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: 0.4s;
+}
+
+/* LOGIN CONTAINER */
+.login-container {
+    background: white;
+    padding: 40px;
+    width: 350px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+    text-align: center;
+    transition: 0.4s;
+}
+
+/* HEADING */
+h1 {
+    color: #312E81;
+    margin-bottom: 10px;
+}
+
+.login-container > p {
+    color: #64748B;
+    margin-bottom: 25px;
+}
+
+/* INPUT GROUP */
+.input-group {
+    text-align: left;
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    color: #334155;
+    font-weight: bold;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    outline: none;
+    background: #F8FAFC;
+    color: #1E293B;
+}
+
+.input-group input:focus {
+    border-color: #7C3AED;
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+    width: 100%;
+    padding: 12px;
+    background: #6D28D9;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.login-btn:hover {
+    background: #4F46E5;
+}
+
+/* SIGN UP */
+.signup {
+    margin-top: 20px;
+    font-size: 14px;
+    color: #64748B;
+}
+
+.signup a {
+    color: #6D28D9;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+/* THEME BUTTON */
+.theme-toggle {
+    padding: 10px 15px;
+    margin-bottom: 25px;
+    background: #EDE9FE;
+    color: #5B21B6;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* DARK MODE */
+body.dark-mode {
+    background: linear-gradient(135deg, #020617, #1E1B4B, #312E81);
+}
+
+body.dark-mode .login-container {
+    background: #1E293B;
+}
+
+body.dark-mode h1 {
+    color: #F8FAFC;
+}
+
+body.dark-mode .login-container > p {
+    color: #CBD5E1;
+}
+
+body.dark-mode .input-group label {
+    color: #F1F5F9;
+}
+
+body.dark-mode .input-group input {
+    background: #334155;
+    color: white;
+    border-color: #475569;
+}
+
+body.dark-mode .signup {
+    color: #CBD5E1;
+}
+
+body.dark-mode .signup a {
+    color: #A78BFA;
+}
+
+body.dark-mode .theme-toggle {
+    background: #334155;
+    color: white;
+}
+
+/* MOBILE RESPONSIVE */
+@media (max-width: 400px) {
+    .login-container {
+        width: 90%;
+        padding: 30px 25px;
+    }
+}
