@@ -1,2 +1,1 @@
-# simple-for-school
-for school purposes
+Lau-a wst-activity
